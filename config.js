@@ -290,7 +290,7 @@ window.PRIYAN_CONFIG = {
      13. FOOTER LINKS (optional labels)
      --------------------------------------------------------------- */
   footer: {
-    navigationTitle: "Explore",
-    copyrightLine: "PRIYAN. All rights reserved."
+    navigationTitle: "Explore and thanks me later , heheheheh ",
+    copyrightLine: "PRIYAN. All rights reserved to anand"
   }
 };
