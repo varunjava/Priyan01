@@ -89,49 +89,49 @@ window.PRIYAN_CONFIG = {
       id: "photo-01",
       image: "assets/photos/photo-01.jpg",
       title: "First Frame",
-      caption: "Caption for photo 01. Write something warm and simple here.",
+      caption: "Confidence is your real superpower.",
       songId: "song-01"
     },
     {
       id: "photo-02",
       image: "assets/photos/photo-02.jpg",
       title: "Golden Hour",
-      caption: "Caption for photo 02. Write something warm and simple here.",
+      caption: "Don't seek perfection, embrace yourself.",
       songId: "song-02"
     },
     {
       id: "photo-03",
       image: "assets/photos/photo-03.jpg",
       title: "Quiet Evening",
-      caption: "Caption for photo 03. Write something warm and simple here.",
+      caption: "You're unique, and that's your beauty.",
       songId: "song-03"
     },
     {
       id: "photo-04",
       image: "assets/photos/photo-04.jpg",
       title: "Bright Day",
-      caption: "Caption for photo 04. Write something warm and simple here.",
+      caption: "Your worth is beyond your appearance.",
       songId: "song-04"
     },
     {
       id: "photo-05",
       image: "assets/photos/photo-05.jpg",
       title: "Soft Light",
-      caption: "Caption for photo 05. Write something warm and simple here.",
+      caption: "Stop comparing, start appreciating yourself.",
       songId: "song-05"
     },
     {
       id: "photo-06",
       image: "assets/photos/photo-06.jpg",
       title: "Open Road",
-      caption: "Caption for photo 06. Write something warm and simple here.",
+      caption: "Confidence is your real superpower.",
       songId: "song-06"
     },
     {
       id: "photo-07",
       image: "assets/photos/photo-07.jpg",
       title: "Last Scene",
-      caption: "Caption for photo 07. Write something warm and simple here.",
+      caption: "Don't seek perfection, embrace yourself.",
       songId: "song-07"
     }
   ],
@@ -188,7 +188,7 @@ window.PRIYAN_CONFIG = {
       id: "video-01",
       file: "assets/videos/video-01.mp4",
       title: "Video One",
-      description: "A short description for this video.",
+      description: "video nhi bheja tumne *( angry)*.",
       status: "coming-soon",
       comingSoonText: "Coming Soon"
     },
@@ -196,7 +196,7 @@ window.PRIYAN_CONFIG = {
       id: "video-02",
       file: "assets/videos/video-02.mp4",
       title: "Video Two",
-      description: "A short description for this video.",
+      description: "gussa hu tum se video nhi bheja",
       status: "coming-soon",
       comingSoonText: "Coming Soon"
     },
@@ -204,7 +204,7 @@ window.PRIYAN_CONFIG = {
       id: "video-03",
       file: "assets/videos/video-03.mp4",
       title: "Video Three",
-      description: "A short description for this video.",
+      description: "video bhej dena please",
       status: "coming-soon",
       comingSoonText: "Coming Soon"
     },
@@ -212,7 +212,7 @@ window.PRIYAN_CONFIG = {
       id: "video-04",
       file: "assets/videos/video-04.mp4",
       title: "Video Four",
-      description: "A short description for this video.",
+      description: "gadhi .",
       status: "coming-soon",
       comingSoonText: "Coming Soon"
     },
@@ -220,7 +220,7 @@ window.PRIYAN_CONFIG = {
       id: "video-05",
       file: "assets/videos/video-05.mp4",
       title: "Video Five",
-      description: "A short description for this video.",
+      description: "pagli",
       status: "coming-soon",
       comingSoonText: "Coming Soon"
     }
@@ -251,15 +251,15 @@ window.PRIYAN_CONFIG = {
     messages: [
       {
         title: "A Note to You",
-        text: "Write your first personal message here. Keep it genuine and simple, in your own words."
+        text: "Some people don't even realise how special they are. They just show up, be themselves, and somehow make ordinary moments feel a little more beautiful. You're one of those people, Priya. Never change that. ."
       },
       {
-        title: "Something I Appreciate",
-        text: "Write a message about something you value or appreciate about her. Keep it honest and warm."
+        title: "Little Things I Appreciate About You ",
+        text: "One thing I truly appreciate about you is simply the person you are. I love how even the little things about you can make a difference in my day. The way you talk, your personality, your little habits, and the way you see things make you special to me. I might not always say it, but I notice and appreciate more about you than you probably realise. I'm genuinely grateful to have someone like you in my life. "
       },
       {
-        title: "Looking Ahead",
-        text: "Write a closing message here. Something hopeful and kind that you would like her to remember."
+        title: "Here's to More Beautiful Moments",
+        text: "I don't know what the future holds, but I hope it brings you countless reasons to smile, new experiences to enjoy, and dreams that slowly turn into reality. I hope you never lose the little things that make you who you are. And wherever life takes you, I hope you always find happiness, genuine people, and moments worth remembering. Keep shining and being yourself. You deserve all the beautiful things coming your way."
       }
     ]
   },
