@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="PRIYAN, a personal streaming-style website for Princess Priya." />
+  <meta name="theme-color" content="#000000" />
+  <title>PRIYAN | Princess Priya</title>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- =====================================================
+       PROFILE SELECTION SCREEN (shown first)
+       ===================================================== -->
+  <div id="profile-screen" class="profile-screen">
+    <div class="profile-inner">
+      <h1 id="profile-screen-title" class="profile-screen-title"></h1>
+      <button id="profile-card" class="profile-card" type="button">
+        <span class="profile-avatar">
+          <img id="profile-image" alt="" />
+        </span>
+        <span id="profile-name" class="profile-name"></span>
+        <span id="profile-subtitle" class="profile-subtitle"></span>
+        <span id="profile-enter" class="profile-enter"></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- =====================================================
+       MAIN APP (shown after profile is selected)
+       ===================================================== -->
+  <div id="app" class="app" hidden>
+
+    <!-- Top bar: brand, desktop navigation, switch profile -->
+    <header class="topbar">
+      <a href="#home" id="brand-name" class="brand"></a>
+      <nav id="top-nav" class="top-nav" aria-label="Main navigation"></nav>
+      <button id="switch-profile-btn" class="btn btn-ghost" type="button"></button>
+    </header>
+
+    <main id="main-content">
+
+      <!-- HERO / HOMEPAGE -->
+      <section id="home" class="hero" aria-labelledby="hero-title">
+        <img id="hero-bg" class="hero-bg" src="" alt="" />
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="hero-content">
+          <span id="hero-badge" class="hero-badge"></span>
+          <h2 id="hero-title" class="hero-title"></h2>
+          <p id="hero-description" class="hero-description"></p>
+          <div class="hero-actions">
+            <a id="hero-primary" class="btn btn-primary" href="#photos"></a>
+            <a id="hero-secondary" class="btn btn-secondary" href="#special"></a>
+          </div>
+        </div>
+      </section>
+
+      <!-- PHOTO GALLERY (7 photos, each with its own song) -->
+      <section id="photos" class="row-section" aria-labelledby="photos-title">
+        <div class="row-head">
+          <h3 id="photos-title" class="row-title"></h3>
+          <p id="photos-subtitle" class="row-subtitle"></p>
+        </div>
+        <div id="photo-row" class="card-row" role="list"></div>
+      </section>
+
+      <!-- VIDEOS (5 slots) -->
+      <section id="videos" class="row-section" aria-labelledby="videos-title">
+        <div class="row-head">
+          <h3 id="videos-title" class="row-title"></h3>
+          <p id="videos-subtitle" class="row-subtitle"></p>
+        </div>
+        <div id="video-row" class="card-row" role="list"></div>
+      </section>
+
+      <!-- MY LIST (saved favourites) -->
+      <section id="mylist" class="row-section" aria-labelledby="mylist-title">
+        <div class="row-head">
+          <h3 id="mylist-title" class="row-title"></h3>
+          <p id="mylist-subtitle" class="row-subtitle"></p>
+        </div>
+        <div id="mylist-grid" class="card-row" role="list"></div>
+        <p id="mylist-empty" class="empty-text" hidden></p>
+        <div class="mylist-actions">
+          <button id="clear-list" class="btn btn-secondary" type="button" hidden></button>
+        </div>
+      </section>
+
+      <!-- SPECIAL MESSAGE -->
+      <section id="special" class="special-section" aria-labelledby="special-title">
+        <div class="row-head">
+          <h2 id="special-title" class="row-title"></h2>
+          <p id="special-subtitle" class="row-subtitle"></p>
+        </div>
+        <div id="special-messages" class="special-messages"></div>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <p id="footer-brand" class="footer-brand"></p>
+        <nav id="footer-nav" class="footer-nav" aria-label="Footer navigation"></nav>
+        <p id="footer-text" class="footer-text"></p>
+        <p id="footer-copyright" class="footer-text"></p>
+      </div>
+    </footer>
+
+    <!-- Mobile bottom navigation -->
+    <nav id="bottom-nav" class="bottom-nav" aria-label="Bottom navigation"></nav>
+  </div>
+
+  <!-- =====================================================
+       FULL-SCREEN PHOTO VIEWER (music is part of this)
+       ===================================================== -->
+  <div id="viewer" class="viewer" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+
+    <div class="viewer-top">
+      <span id="viewer-counter" class="viewer-counter"></span>
+      <button id="viewer-close" class="icon-btn" type="button" aria-label="Close">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+      </button>
+    </div>
+
+    <div id="viewer-stage" class="viewer-stage">
+      <button id="viewer-prev" class="viewer-arrow viewer-arrow-prev" type="button" aria-label="Previous photo">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
+      </button>
+
+      <figure class="viewer-figure">
+        <div class="viewer-image-wrap">
+          <img id="viewer-img" class="viewer-img" src="" alt="" />
+          <div id="viewer-missing" class="viewer-missing" hidden></div>
+        </div>
+      </figure>
+
+      <button id="viewer-next" class="viewer-arrow viewer-arrow-next" type="button" aria-label="Next photo">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+      </button>
+    </div>
+
+    <div class="viewer-info">
+      <h4 id="viewer-title" class="viewer-title"></h4>
+      <p id="viewer-caption" class="viewer-caption"></p>
+
+      <div class="now-playing">
+        <span id="viewer-now-label" class="now-label"></span>
+        <span id="viewer-song-title" class="song-title"></span>
+        <span id="viewer-song-artist" class="song-artist"></span>
+      </div>
+
+      <div class="viewer-controls">
+        <button id="viewer-play" class="control-btn control-main" type="button" aria-label="Play song">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path id="viewer-play-icon" d="M8 5v14l11-7z" /></svg>
+        </button>
+        <button id="viewer-mute" class="control-btn" type="button" aria-label="Mute">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path id="viewer-mute-icon" d="M4 9h4l5-4v14l-5-4H4z" /></svg>
+        </button>
+        <button id="viewer-list" class="control-btn" type="button" aria-label="Add to My List">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path id="viewer-list-icon" d="M12 5v14M5 12h14" /></svg>
+        </button>
+      </div>
+
+      <p id="viewer-hint" class="viewer-hint"></p>
+      <p id="viewer-status" class="viewer-status" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+
+  <!-- Hidden audio player used for all 7 songs -->
+  <audio id="player" preload="none"></audio>
+
+  <!-- Config must load before script.js -->
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
