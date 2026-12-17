@@ -124,7 +124,7 @@ window.PRIYAN_CONFIG = {
       id: "photo-06",
       image: "assets/photos/photo-06.jpg",
       title: "Open Road",
-      caption: "Confidence is your real superpower.",
+      caption: "Confidence is your real superpower .",
       songId: "song-06"
     },
     {
